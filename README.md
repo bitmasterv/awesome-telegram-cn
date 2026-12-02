@@ -20,6 +20,7 @@
 * [@nosticker_bot](https://t.me/nosticker_bot) - 删除发布到该组的任何贴纸
 * [@daysandbox_bot](https://t.me/daysandbox_bot) - 删除最近24小时内加入群组的用户的链接组合帖子
 * [@m00dbot](https://t.me/m00dbot) - 开源机器人，用于焦虑和抑郁的自我测试。
+* [@linwan_velvet_bot](https://t.me/linwan_velvet_bot) - 中英双语 AI 陪伴：10 个角色、长期记忆、语音回复、写真与短视频（暧昧但不露骨）。
  
 
 ### 内联（inline）机器人
