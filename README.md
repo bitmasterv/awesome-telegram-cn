@@ -13,6 +13,7 @@
 * [@AlertBot](https://telegram.me/AlertBot) - 警报机器人。
 * [@comstatbot](https://telegram.me/comstatbot) - 收集聊天统计数据，将其可视化。
 * [@savevideobot](https://telegram.me/savevideobot) - 从youtube和其他数十个视频共享网站下载您最喜爱的视频。
+* [@imbawallet_bot](https://t.me/imbawallet_bot) - IMBA Wallet 多链加密钱包 Telegram Mini App，支持 USDT/TON/BTC 充值、即时虚拟 Visa/Mastercard 卡（Apple Pay/Google Pay）、150+ 国家旅行 eSIM 及数字礼品卡。
 * [@zodiac_bot](https://telegram.me/zodiac_bot) - 显示你的星座运势。
 * [@movie_adviser_bot](https://telegram.me/movie_adviser_bot) - 每天提供评分最高的电影。
 * [@Cashgamebot](https://telegram.me/Cashgamebot) - 电报机器人中的第一个在线赌场。
